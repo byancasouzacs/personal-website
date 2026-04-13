@@ -22,7 +22,7 @@ export default function PortfolioPage() {
 
             <div className="project-image">
               <img 
-                src="/foto_cad.jpeg" 
+                src="./foto_cad.jpeg" 
                 alt="Protótipo do Alerta Campus"
                 className="project-photo"
               />
@@ -72,12 +72,12 @@ export default function PortfolioPage() {
 
             <div className="project-gallery">
               <img 
-                src="/foto_ip1.jpeg" 
+                src="./foto_ip1.jpeg" 
                 alt="Protótipo do O Pesadelo de Jack - Parte 1"
                 className="project-photo"
               />
               <img 
-                src="/foto_ip2.jpeg" 
+                src="./foto_ip2.jpeg" 
                 alt="Protótipo do O Pesadelo de Jack - Parte 2"
                 className="project-photo"
               />

@@ -5,7 +5,7 @@ export default function HomePage() {
       <section className="section profile-section">
         <div className="profile-container">
           <img 
-            src="/foto_byanca.jpeg" 
+            src="./foto_byanca.jpeg" 
             alt="Foto de perfil de Byanca Souza"
             className="profile-photo"
           />
